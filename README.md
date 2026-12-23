@@ -126,9 +126,4 @@ uvicorn main:app --reload --host 0.0.0.0 --port 8000
 
 ✂️ **Huffman Compression** — Variable-length encoding for source files  
 🔑 **Smart Hashing** — Replace patterns with compact hash references  
-🧠 **Context-Aware Chunking** — Semantic splits at function boundaries  
-⚡ **Drop-In Integration** — Works with any agent workflow
-
----
-
-Built at **HackSRM 7.0**
+🧠 **Context-Aware Chunking** — Semantic splits at function boundaries
