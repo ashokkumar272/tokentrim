@@ -1,12 +1,18 @@
 # TokenTrim
 
-Compress your codebase context with Huffman coding & intelligent hashing — so LLMs see more while you pay less.
+React and FastAPI prototype for experimenting with source-code compression and chunking for LLM context.
+
+Built for HackSRM7. Try a source file containing a repeated function, then compare the original text, the transformed representation and the information required to reconstruct it. Huffman coding changes the byte representation. To estimate a model's input cost, count the complete prompt, including any reference table, with that model's tokenizer.
+
+## Explore the implementation
+
+The [React client](client/src) connects to a [FastAPI service](server/main.py). Use the interactive API docs to inspect the input and response formats.
 
 ## Quick Start
 
 ### macOS / Linux
 ```bash
-./start-all.sh
+bash start-all.sh
 ```
 
 ### Windows
@@ -21,13 +27,13 @@ start-all.bat
 Terminal 1 — Backend:
 ```bash
 cd server
-./start.sh
+bash start.sh
 ```
 
 Terminal 2 — Frontend:
 ```bash
 cd client
-./start.sh
+bash start.sh
 ```
 
 ### Windows
